@@ -11,4 +11,4 @@ Considerando que exitem blocos de ação para cada select (o select1 irá intera
 No script, foi declarado que toda vez que o select com a class 'changeSelect' fosse alterado (change) todos os inputs do bloco iriam sumir e o input referenciado pelo option selecionado
 
 ### Código:
-https://jsfiddle.net/shotei/e0warw4n/1/
+https://jsfiddle.net/shotei/e0warw4n/4/
