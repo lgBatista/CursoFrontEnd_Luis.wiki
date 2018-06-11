@@ -7,3 +7,5 @@ O incremento dessa página será dado sempre que algum 'issue' for resolvido e a
 
 ### Funcionalidades:
 [Exibição de itens dinamicamente](https://github.com/jeanhenriqq/CursoFrontEnd_Luis/wiki/Exibi%C3%A7%C3%A3o-de-itens-dinamicamente)
+
+[Exibição de abas mobile](https://github.com/lgBatista/CursoFrontEnd_Luis/wiki/Exibi%C3%A7%C3%A3o-de-abas-mobile)
